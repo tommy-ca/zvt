@@ -1,5 +1,8 @@
 # ZVT Project Steering Committee & Roadmap - ENHANCED EDITION
 
+Status at a glance (Aug 18, 2025): Epic 1 COMPLETE • Services READY • Connectors IN PROGRESS
+See `docs/CRYPTO_OVERVIEW.md` for a contributor on-ramp.
+
 ## Project Vision & Strategic Direction
 
 ### Long-term Vision (2025-2027)
@@ -88,11 +91,12 @@ ZVT aims to become the de facto open-source platform for quantitative trading, b
 
 ##### Phase 3: 🔄 **Exchange Integration** (IN PROGRESS - Weeks 9-12)
 - [ ] 🔄 **Multi-Exchange Connectors**
-  - Binance API integration (REST + WebSocket)
-  - OKX API integration (REST + WebSocket)
-  - Bybit API integration (REST + WebSocket)
-  - Coinbase Pro API integration
-  - Rate limit management and error recovery per exchange
+  - [x] Binance API integration (scaffold + initial handlers)
+  - [x] OKX API integration (scaffold + initial handlers)
+  - [x] Bybit API integration (scaffold + initial handlers)
+  - [x] Coinbase API integration (scaffold + initial handlers)
+  - [ ] End-to-end soak tests per exchange (testnet)
+  - [ ] Rate limit management and error recovery per exchange
 
 - [ ] 📋 **Data Recording Pipeline**
   - Integration with ZVT recorder framework
@@ -121,6 +125,16 @@ ZVT aims to become the de facto open-source platform for quantitative trading, b
 - [x] ✅ **Statistics & Monitoring**: Built-in metrics collection and reporting
 - [ ] 📋 **Database Integration**: Service integration with ZVT data schemas
 - [ ] 📋 **Caching Layer**: Redis-based caching for high-frequency data
+
+#### Milestone Gates (Go/No-Go)
+- Gate G1 (end Week 10): Binance testnet E2E across 10 symbols running 48h with <5s E2E latency
+- Gate G2 (end Week 12): Multi-exchange parity checks on 10 overlapping symbols; <1% price deviation sustained
+
+#### OKRs (Q1–Q2 2025)
+- O1 Reliability: 99.5% stream uptime across 30-day window (KR: alert MTTR <10m)
+- O2 Scale: 10K msgs/s sustained per exchange (KR: <50ms message handling p95)
+- O3 Data Quality: <0.5% missing 1m klines over 30 days (KR: automatic gap repair <1h)
+
 
 ---
 

@@ -22,6 +22,11 @@ Whether the addition of some new elements will be useful to you needs to be asse
 
 **Read the docs:[https://zvt.readthedocs.io/en/latest/](https://zvt.readthedocs.io/en/latest/)**
 
+- Crypto Integration Overview (preview): `docs/CRYPTO_OVERVIEW.md`
+- Roadmap (enhanced): `ZVT_STEERING_ROADMAP_UPDATED.md`
+- Contributing Guide: `CONTRIBUTING.md`
+- Changelog: `CHANGELOG.md`
+
 ### Install
 ```
 python3 -m pip install -U zvt
