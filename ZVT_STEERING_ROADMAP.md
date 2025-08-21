@@ -1,5 +1,7 @@
 # ZVT Project Steering Committee & Roadmap
 
+Note: For the latest crypto integration status and service roadmap details, see `ZVT_STEERING_ROADMAP_UPDATED.md` and the consolidated `docs/CRYPTO_OVERVIEW.md`.
+
 ## Project Vision & Strategic Direction
 
 ### Long-term Vision (2025-2027)
